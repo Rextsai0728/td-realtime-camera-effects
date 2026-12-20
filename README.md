@@ -1,4 +1,4 @@
-# TD Realtime Face Effects
+# TD Realtime Camera Effects
 
 Three real-time camera effects for TouchDesigner (2025, non-commercial license friendly): a water **Ripple** you disturb by moving, a **Matrix Rain** portrait built from falling glyphs, and a **Crayon Light** filter with hand-drawn "line boil".
 
