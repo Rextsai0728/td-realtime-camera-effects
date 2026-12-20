@@ -1,0 +1,7 @@
+*.toe.dir/
+*.toe.toc
+Backup/
+CrashAutoSave*
+*_log.json
+*_shot.png
+__pycache__/
